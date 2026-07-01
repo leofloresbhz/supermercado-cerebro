@@ -1,0 +1,24 @@
+# .gitignore — o que o Git deve IGNORAR (nunca sobe ao GitHub)
+# Regra de ouro: segredo e dado sensível NÃO entram no repositório.
+
+# --- Segredos: NUNCA versionar ---
+.env
+*.env
+senhas.txt
+tokens/
+*.key
+*.pem
+*secret*
+
+# --- Dados operacionais sensíveis (exportações do PDV/ERP) ---
+# Descomente/ajuste conforme sua necessidade. Guarde estes arquivos localmente.
+dados/
+*.csv
+
+# --- Arquivos do sistema operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Temporários ---
+*.tmp
+*.log
